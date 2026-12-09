@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin" id="rf">
+<title>Tele Macaira</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
+<script>window.Hls||document.write('<script src="https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.15/hls.min.js"><\/script>')</script>
+<style>
+/* alturas del pie: fila de grupos (--gh) y fila de canales (--ch) --gh:clamp(34px,6vh,48px);--ch:clamp(46px,9.5vh,68px) */
+:root{--gh:clamp(34px,6vh,48px);--ch:clamp(34px,6vh,48px)}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#000;font:clamp(14px,2.4vmin,20px) sans-serif;-webkit-user-select:none;user-select:none}
+body{display:flex;flex-direction:column}
+#p{position:relative;flex:1;min-height:0;background:#000;overflow:hidden}
+video,iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0;background:#000;object-fit:contain}
+iframe{display:none;-webkit-user-select:none;user-select:none}
+iframe:focus,iframe:focus-visible{outline:0}
+#w{display:none;z-index:3;position:absolute;top:50%;left:50%;width:48px;height:48px;margin:-29px 0 0 -29px;border:5px solid rgba(255,255,255,.25);border-top-color:#fff;border-radius:50%;animation:r 1s linear infinite;pointer-events:none}
+#pi{display:none;z-index:3;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);font-size:4em;color:#fff;text-shadow:0 0 8px #000;pointer-events:none}
+@keyframes r{to{transform:rotate(360deg)}}
+#hz{display:none;position:absolute;left:0;right:0;bottom:0;height:calc(var(--gh) + var(--ch) + 13px);z-index:4}
+#s{flex:none;padding:6px 14px;background:#1a1a1a;color:#fff;font-size:.9em}
+#s:empty{display:none}
+nav{flex:none;display:flex;flex-direction:column;align-items:center;gap:4px;padding:4px 0;background:#000;border-top:1px solid #222}
+#gw{display:flex;gap:4px;width:95%;height:var(--gh)}
+#gr{display:flex;gap:4px;flex:1;min-width:0;height:100%}
+#lk,#oj{width:var(--gh);padding:0}
+#ao{display:none;position:absolute;top:0;left:0;right:0;bottom:0;z-index:2;background:#000;color:#8a9199;flex-direction:column;align-items:center;justify-content:center;gap:.3em;text-align:center;padding:0 5%}
+#ao b{font-size:2.2em;font-weight:normal}
+#ao span{font-size:1.1em;color:#aab}
+#p.ao #ao{display:flex}
+/* Cuadro con el número de canal que se está marcando con las teclas 0-9 */
+#dg{display:none;position:absolute;top:4%;right:4%;z-index:8;min-width:2.2em;padding:.15em .5em;background:rgba(0,0,0,.78);color:#fff;border:2px solid #1976d2;border-radius:10px;text-align:center;pointer-events:none;font-size:3.2em;line-height:1.1}
+#dg small{display:block;font-size:.4em;color:#9ec8f5;margin-top:.2em;max-width:12em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+/* Ecualizador simulado: 5 canales x 6 segmentos separados por una línea fina (el hueco deja ver el negro) */
+#eq{display:flex;gap:.5em;height:4.2em;margin:.5em 0 .4em;transition:opacity .3s}
+#eq.idle{opacity:.35}
+.ec{display:flex;flex-direction:column-reverse;gap:2px;width:1.4em}
+.ec div{flex:1;background:#202020;border-radius:1px;transition:background .06s}
+.ec .on{box-shadow:0 0 6px rgba(66,165,245,.45)}
+.ec .on:nth-child(1){background:#1565c0}
+.ec .on:nth-child(2){background:#1976d2}
+.ec .on:nth-child(3){background:#1e88e5}
+.ec .on:nth-child(4){background:#42a5f5}
+.ec .on:nth-child(5){background:#64b5f6}
+.ec .on:nth-child(6){background:#bbdefb}
+#p.ao video,#p.ao iframe{opacity:0!important}   /* el video sigue reproduciéndose: solo se oculta (opacity, no display, para que el audio no se corte) */
+#c{display:flex;gap:4px;width:95%;height:var(--ch)}
+#lw{position:relative;flex:1;min-width:0;display:flex}
+.f{position:absolute;top:0;bottom:0;width:clamp(20px,8%,48px);pointer-events:none;opacity:0;transition:opacity .2s;z-index:1}
+#fl{left:0;background:linear-gradient(to right,#000,rgba(0,0,0,0))}
+#fr{right:0;background:linear-gradient(to left,#000,rgba(0,0,0,0))}
+#l{display:flex;flex:1;min-width:0;overflow-x:auto;scroll-behavior:smooth;scrollbar-width:none}
+#l::-webkit-scrollbar{display:none}
+button{flex:none;height:100%;padding:0 clamp(12px,3vw,24px);border:0;background:none;color:#ddd;font:inherit;cursor:pointer;white-space:nowrap}
+button:hover{background:#222}
+button.i{display:flex;align-items:center;justify-content:center;background:#2d2d2d;color:#fff;border-radius:6px;padding:0 clamp(10px,2.5vw,20px)}
+button.i:hover{background:#444}
+button.i.d{opacity:.3;cursor:default}
+button.i.d:hover{background:#2d2d2d}
+button.i.pn,button.i.pn:hover{background:#1976d2}
+button.i svg{width:1.5em;height:1.5em}
+button.on{background:#1976d2;color:#fff;cursor:default}
+button:focus{background:#333;outline:3px solid #fff;outline-offset:-3px}
+button.on:focus,button.on:hover{background:#1976d2}
+button.g{flex:1;min-width:0;padding:0 6px;background:#161616;color:#aaa;border-radius:6px;border-bottom:3px solid transparent;overflow:hidden;text-overflow:ellipsis}
+button.g:hover{background:#222}
+button.g .n{font-size:.75em}   /* cantidad de canales: 3/4 del tamaño del nombre del grupo */
+button.g.ga{background:#2d2d2d;color:#fff}
+button.g[data-p="1"]{border-bottom-color:#1976d2}
+</style>
+</head>
+<body>
+<div id="p">
+<video id="v" autoplay playsinline poster="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAIAAACQd1PeAAAADElEQVR4nGNgYGAAAAAEAAH2FzhVAAAAAElFTkSuQmCC" onclick="tg()"></video>
+<iframe id="i" tabindex="-1" allow="autoplay; fullscreen; encrypted-media" allowfullscreen></iframe>
+<div id="ao" onclick="ac()"><b>♪ Solo audio</b><div id="eq" class="idle"></div><span id="an"></span></div>
+<div id="w"></div>
+<div id="pi">▶</div>
+<div id="dg"></div>
+<div id="hz"></div>
+</div>
+<div id="s"></div>
+<nav id="n">
+<div id="gw">
+<button class="i" id="oj" onclick="ta()" aria-pressed="false"></button>
+<div id="gr"></div>
+<button class="i" id="lk" onclick="tl()" aria-pressed="false"></button>
+</div>
+<div id="c">
+<button class="i" id="al" onclick="sc(-1)" title="Anterior"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<div id="lw">
+<div id="fl" class="f"></div>
+<div id="l">
+<!-- Para agregar un video: copia una línea y cambia el nombre, la URL y el grupo (data-g; si es nuevo, se crea solo).
+     Opcional data-t="h" (HLS), "d" (DASH), "v" (archivo), "f" (página incrustada) si el tipo no se detecta solo. -->
+	<button onclick="play(this)" data-g="BOLIVIA" data-u="https://geo.dailymotion.com/player/x12yfi.html?video=x9nzqpo">Btv</button>
+	<button onclick="play(this)" data-g="BOLIVIA" data-r="n" data-u="https://mdstrm.com/live-stream-playlist/692b7e7ac84183fcf9e3462d.m3u8">Unitel</button>
+	<button onclick="play(this)" data-g="BOLIVIA" data-u="https://geo.dailymotion.com/player/x12yfi.html?video=x84eirw&mute=false">Atb</button>
+	<button onclick="play(this)" data-g="BOLIVIA" data-u="https://geo.dailymotion.com/player/x12yfi.html?video=xbzwtyy">Red UNO</button>
+	<button onclick="play(this)" data-g="BOLIVIA" data-u="https://5fe2654d6127d.streamlock.net:443/cadenaa/videocadenaa/playlist.m3u8">Cadena A</button>
+	<button onclick="play(this)" data-g="BOLIVIA" data-u="https://geo.dailymotion.com/player/x12yfi.html?video=x9o85bc">El Deber</button>
+	<button onclick="play(this)" data-g="BOLIVIA" data-u="https://tv2.bitstreaming.net:3576/multi_live/play.m3u8">Gigavision</button>
+<!--
+	<button onclick="play(this)" data-g="BOLIVIA" data-u="http://190.181.61.93:8000/play/a00j/index.m3u8">Bolivision</button>
+	<button onclick="play(this)" data-g="BOLIVIA" data-u="https://www.redpat.tv:8000/play/12/index.m3u8">Pat</button>
+-->	
+	<button onclick="play(this)" data-g="ARGENTINA" data-yt="UCs231K71Bnu5295_x0MB5Pg" data-u="https://www.youtube.com/embed/live_stream?channel=UCs231K71Bnu5295_x0MB5Pg&autoplay=1&mute=0">Canal Siete</button>
+	<!--button onclick="play(this)" data-g="ARGENTINA" data-u="https://streaming.onnethn.com/TELEFE/index.m3u8">Telefe</button-->
+	<!--button onclick="play(this)" data-g="ARGENTINA" data-u="http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8">Telefe</button-->
+	<button onclick="play(this)" data-g="ARGENTINA" data-u="http://190.108.83.69:8000/play/a08l/index.m3u8">Telefe</button>	
+	<button onclick="play(this)" data-g="ARGENTINA" data-yt="UCUT4NmGqjrVpKf2JyiS_bbA" data-u="https://www.youtube.com/embed/live_stream?channel=UCUT4NmGqjrVpKf2JyiS_bbA&autoplay=1&mute=0">El Nueve</button>
+	<button onclick="play(this)" data-g="ARGENTINA" data-r="n" data-u="https://live-01-02-eltrece.vodgc.net/eltrecetv/index.m3u8">El Trece</button>
+	<button onclick="play(this)" data-g="ARGENTINA" data-u="https://iptv.bitred.cl/ELGOURMET_HD/index.m3u8">El Gourmet 1</button>
+	<button onclick="play(this)" data-g="ARGENTINA" data-u="https://streaming.onnethn.com/EL_GOURMET/index.m3u8">El Gourmet 2</button>
+	<button onclick="play(this)" data-g="ARGENTINA" data-u="https://stream1.sersat.com/hls/argentinisima.m3u8">Argentinisima</button>
+	<button onclick="play(this)" data-g="ARGENTINA" data-u="https://stream-gtlc.telecentro.net.ar/hls/tierramiahls/main.m3u8">Tierra Mia</button>
+	<button onclick="play(this)" data-g="ARGENTINA" data-u="https://stream1.sersat.com/hls/garagetv.m3u8">El Garage</button>
+	
+	<button onclick="play(this)" data-g="ESPAÑA" data-u="https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8">Tve Lat</button>
+	<button onclick="play(this)" data-g="ESPAÑA" data-u="https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619&avod=1&coppa=0&td=6&is_lat=%5BLMT%5D&dnt=%5BDNS%5D&us_privacy=%5BUS_PRIVACY%5D&did=%5BDEVICE_ID%5D&ip=%5BIP%5D&ua=%5BUA%5D&ifa_type=%5BIFA_TYPE%5D&app_bundle=%5BAPP_BUNDLE%5D">Tve La 1</button>
+	<button onclick="play(this)" data-g="ESPAÑA" data-u="https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618">Tve La 2</button>
+	<button onclick="play(this)" data-g="ESPAÑA" data-yt="UCOCGPFW1UqPP9zdol7vEK1A" data-u="https://www.youtube.com/embed/live_stream?channel=UCOCGPFW1UqPP9zdol7vEK1A&autoplay=1&mute=0">La Septima</button>
+	<button onclick="play(this)" data-g="ESPAÑA" data-u="https://play.cdn.enetres.net/091DB7AFBD77442B9BA2F141DCC182F5021/live.smil/playlist.m3u8">Tr3ce</button>
+	<button onclick="play(this)" data-g="ESPAÑA" data-r="n" data-u="http://90.163.85.113:8093/stream/51/index.m3u8">DMAX</button>
+	<button onclick="play(this)" data-g="ESPAÑA" data-u="https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8">Real Madrid TV</button>
+	
+	<button onclick="play(this)" data-g="MUNDO" data-u="https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8">DW Lat DE</button>
+	<button onclick="play(this)" data-g="MUNDO" data-u="https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist1080p.m3u8">CNN Esp US</button>
+	<button onclick="play(this)" data-g="MUNDO" data-u="https://streamtv.onliv3.online:1936/exito-tv/exito-tv/playlist.m3u8">RT Lat RU</button>
+	<button onclick="play(this)" data-g="MUNDO" data-u="https://dash4.antik.sk/live/test_cgtn_esp_tizen/playlist.m3u8">CGTN Lat CH</button>
+<!--
+	<button onclick="play(this)" data-g="MUNDO" data-u="https://barinaslive1.boldmss.com/NATGEO/NATGEO.isml/NATGEO.m3u8">NatGeo</button>
+	<button onclick="play(this)" data-g="MUNDO" data-u="https://barinaslive1.boldmss.com/COMEDY/COMEDY.isml/COMEDY.m3u8">Comedy-C</button>
+	<button onclick="play(this)" data-g="MUNDO" data-u="https://barinaslive1.boldmss.com/FX/FX.isml/FX.m3u8">FX</button>
+
+	<button onclick="play(this)" data-g="MUNDO" data-u="http://158.172.155.130:8000/play/a0at/index.m3u8">TNT Novelas</button>
+-->
+	<button onclick="play(this)" data-g="MUNDO" data-u="https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8">Todo Novelas</button>
+	<button onclick="play(this)" data-g="MUNDO" data-u="https://amg01821-lovetvchannels-lovetheplanetsp-tivify-tivify-vycsr.amagi.tv/480p/index.m3u8">LoveThePlanet</button>
+<!--
+	<button onclick="play(this)" data-g="MUNDO" data-u="https://d1k3vzh2ivy22k.cloudfront.net/Historia.m3u8">Historia</button>
+-->
+	<button onclick="play(this)" data-g="CINE/SERIES" data-u="https://streaming.onnethn.com/EUROPA/index.m3u8">Europa</button>
+	<button onclick="play(this)" data-g="CINE/SERIES" data-u="https://streaming.onnethn.com/GOLDEN_PREMIERE/index.m3u8">Golden-P</button>
+	<button onclick="play(this)" data-g="CINE/SERIES" data-u="https://streaming.onnethn.com/HBO/index.m3u8">HBO</button>
+	<button onclick="play(this)" data-g="CINE/SERIES" data-u="https://streaming.onnethn.com/HBO2/index.m3u8">HBO 2</button>
+	<button onclick="play(this)" data-g="CINE/SERIES" data-u="https://streaming.onnethn.com/CINEMAX/playlist.m3u8">Cinemax</button>
+	<button onclick="play(this)" data-g="CINE/SERIES" data-u="https://streaming.onnethn.com/STAR_CHANNEL/index.m3u8">Star</button>
+	<button onclick="play(this)" data-g="CINE/SERIES" data-u="https://streaming.onnethn.com/AXN_HD/playlist.m3u8">AXN</button>
+	<button onclick="play(this)" data-g="CINE/SERIES" data-u="https://streaming.onnethn.com/HGTV/index.m3u8">HGTV</button>
+	<button onclick="play(this)" data-g="CINE/SERIES" data-u="https://streaming.onnethn.com/TLC/index.m3u8">TLC</button>
+	<button onclick="play(this)" data-g="CINE/SERIES" data-u="https://streaming.onnethn.com/DISCOVERY_TURBO/index.m3u8">D-Turbo</button>
+	
+	<button onclick="play(this)" data-g="DEPORTES" data-u="https://stream1.antenaplay.ro/promo/nba-meci/chunklist_w584419817.m3u8">NBA AP</button>
+	<button onclick="play(this)" data-g="DEPORTES" data-r="n" data-u="https://streaming.onnethn.com/FOX/index.m3u8">FOX</button>
+	<button onclick="play(this)" data-g="DEPORTES" data-u="https://streaming.onnethn.com/TNT_SPORTS/index.m3u8">TNT</button>
+	<button onclick="play(this)" data-g="DEPORTES" data-r="n" data-u="https://amg26268-amg26268c14-freelivesports-emea-10267.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg26268-sportsstudio-tycsports-freelivesportsemea/playlist.m3u8">TyC SportsFan</button>
+	<button onclick="play(this)" data-g="DEPORTES" data-r="n" data-u="https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho_3.m3u8">ESPN T8</button>
+	<button onclick="play(this)" data-g="DEPORTES" data-r="n" data-u="http://45.170.130.224:8000/play/a020/index.m3u8">TyC Sports</button>
+<!--
+	<button onclick="play(this)" data-g="DEPORTES" data-r="n" data-u="http://158.172.155.130:8000/play/a09y/index.m3u8">DeporTV</button>
+	<button onclick="play(this)" data-g="DEPORTES" data-r="n" data-u="http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8">ESPN Pre</button>
+	<button onclick="play(this)" data-g="DEPORTES" data-r="n" data-u="http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8">TNT Pre</button>
+-->
+	<button onclick="play(this)" data-g="CINE 2" data-u="https://amc-amcespanol-1-us.plex.wurl.tv/4300.m3u8">AMC</button>
+	<button onclick="play(this)" data-g="CINE 2" data-r="n" data-u="http://190.93.224.42/SONY-CHANNEL/index.m3u8">Sony Canal</button>
+	<button onclick="play(this)" data-g="CINE 2" data-u="https://a-cdn.klowdtv.com/live1/cine_720p/playlist.m3u8">Sony Cine</button>
+	<button onclick="play(this)" data-g="CINE 2" data-u="https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8">My Time</button>
+	<button onclick="play(this)" data-g="CINE 2" data-u="https://d1si3n1st4nkgb.cloudfront.net/10502/88886011/hls/master.m3u8?ads.xumo_channelId=88886011">Cine Romentico</button>
+	<button onclick="play(this)" data-g="CINE 2" data-u="https://edge.essastream.com/orbittv/index.m3u8">Orbit TV</button>
+	<button onclick="play(this)" data-g="CINE 2" data-u="https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8">Cosmos</button>
+	<button onclick="play(this)" data-g="CINE 2" data-r="n" data-u="https://streaming01.mikrolive.tv/bayrestv/live/playlist.m3u8">Bayres</button>
+	<button onclick="play(this)" data-g="CINE 2" data-u="https://stmv6.voxtvhd.com.br/cineaccion/cineaccion/playlist.m3u8">Extrema</button>
+	<button onclick="play(this)" data-g="CINE 2" data-u="https://videostream.shockmedia.com.ar:19360/multivisioncable/multivisioncable.m3u8">Multivision</button>
+</div>
+<div id="fr" class="f"></div>
+</div>
+<button class="i" id="ar" onclick="sc(1)" title="Siguiente"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+</div>
+</nav>
+<script>
+var d=document,v=d.getElementById("v"),f=d.getElementById("i"),s=d.getElementById("s"),
+    n=d.getElementById("n"),l=d.getElementById("l"),pi=d.getElementById("pi"),
+    B=n.getElementsByTagName("button"),hz=d.getElementById("hz"),ht,h,dp,m,L,tm,re=0,le="",ne=0,st=0,cu,am=0;
+
+// ===== CONFIGURACIÓN =====
+var AUTO_OCULTAR=false;   // true: el pie se oculta solo tras TIEMPO_OCULTAR; false: arranca fijo (siempre visible)
+var TIEMPO_OCULTAR=15;   // segundos sin actividad antes de ocultar el pie
+var CANAL_INICIAL="Btv";   // nombre exacto del canal que se reproduce al cargar (si no existe, el primero)
+var MOSTRAR_CANTIDAD=true;   // true: muestra la cantidad de canales junto al nombre de cada grupo, p. ej. "BOLIVIA (7)"; false: solo el nombre
+var SOLO_AUDIO=false;    // true: arranca en modo solo audio (video oculto); false: arranca con el video visible
+var DM_BLOQUEAR_PUNTERO="auto";   // puntero sobre los canales de Dailymotion: "auto" = bloqueado solo en TV (Android sin pantalla táctil, evita el avance 2x);
+                                  // "siempre" = bloqueado en todo dispositivo sin pantalla táctil (en PC no se puede pulsar el icono de silencio del reproductor);
+                                  // "nunca" = nunca bloqueado
+// =========================
+
+// Pie de página: se oculta tras 30 s sin actividad y reaparece al mover el mouse, tocar o pulsar una tecla
+// El candado (pin=1) lo mantiene visible de forma permanente
+var hid=0,rev=0,pin=AUTO_OCULTAR?0:1;
+function show(){
+  if(hid){hid=0;rev=Date.now()}                // se acaba de revelar
+  n.style.display="";ed();hz.style.display="none";clearTimeout(ht);
+  if(!pin)ht=setTimeout(function(){hid=1;n.style.display="none";hz.style.display="block"},TIEMPO_OCULTAR*1000);
+}
+// Candado: fija el pie (no se oculta) o vuelve al ocultamiento automático
+var IC_A='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',
+    IC_B='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 7.5-2"/></svg>';
+function ikp(){
+  var k=d.getElementById("lk");
+  k.innerHTML=pin?IC_A:IC_B;
+  k.className=pin?"i pn":"i";
+  k.title=pin?"Pie de página fijo: pulsa para ocultarlo automáticamente":"Pulsa para fijar el pie de página";
+  k.setAttribute("aria-pressed",pin?"true":"false");
+}
+function tl(){pin=pin?0:1;ikp();show()}
+
+// Ojo: modo solo audio (oculta el video con una cubierta negra; la reproducción y el audio siguen)
+var sa=SOLO_AUDIO?1:0,
+    OJ='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/>',
+    IO_A=OJ+'</svg>',
+    IO_B=OJ+'<path d="M3 3l18 18"/></svg>';
+function ika(){
+  var k=d.getElementById("oj"),i,a=l.getElementsByTagName("button"),nm="";
+  for(i=0;i<a.length;i++)if(a[i].className=="on"){nm=a[i].textContent;break}
+  k.innerHTML=sa?IO_B:IO_A;
+  k.className=sa?"i pn":"i";
+  k.title=sa?"Solo audio activo: pulsa para mostrar el video":"Pulsa para ver solo el audio (oculta el video)";
+  k.setAttribute("aria-pressed",sa?"true":"false");
+  d.getElementById("p").className=sa?"ao":"";
+  d.getElementById("an").textContent=nm;
+  eqm();
+}
+function ta(){sa=sa?0:1;ika();show()}
+// Click sobre la cubierta: pausa/reanuda (solo si se reproduce con el elemento de video; en un marco no hace nada)
+function ac(){if(f.style.display!="block")tg()}
+
+// Ecualizador simulado (no reacciona al sonido real). Solo se mueve en modo solo audio y mientras el audio suena:
+// se detiene con el spinner, un error, la pausa, el silencio o al cambiar de canal, y queda atenuado con 1 segmento encendido.
+var EQ_S=6,                                   // segmentos por canal
+    EQ_R=[[140,260],[90,190],[170,300],[110,220],[150,240]],   // ritmo de cada canal: [mín, máx] ms entre saltos (distintos para que no se sincronicen)
+    eqc=[],eqt=[],eqv=[],eqrun=0,eqp=0,er=0,  // er=1: hubo un error de carga
+    eqe=d.getElementById("eq");
+(function(){
+  var i,j,c;
+  for(i=0;i<EQ_R.length;i++){
+    c=d.createElement("div");c.className="ec";
+    for(j=0;j<EQ_S;j++)c.appendChild(d.createElement("div"));
+    eqe.appendChild(c);eqc.push(c);eqv.push(0);
+  }
+})();
+function eqd(i,n){var k=eqc[i].childNodes,j;for(j=0;j<k.length;j++)k[j].className=j<n?"on":"";eqv[i]=n}
+function eqtick(i){
+  if(!eqrun)return;
+  var t=1+Math.floor(Math.pow(Math.random(),1.3)*EQ_S),c=eqv[i];
+  eqd(i,t>c?t:Math.max(t,c-2));               // sube de golpe y baja de a poco, como un medidor LED
+  eqt[i]=setTimeout(function(){eqtick(i)},EQ_R[i][0]+Math.random()*(EQ_R[i][1]-EQ_R[i][0]));
+}
+function eqstart(){
+  if(eqrun)return;
+  eqrun=1;eqe.className="";
+  for(var i=0;i<EQ_R.length;i++)(function(i){eqt[i]=setTimeout(function(){eqtick(i)},i*60)})(i);
+}
+function eqstop(){
+  eqrun=0;eqe.className="idle";
+  for(var i=0;i<EQ_R.length;i++){clearTimeout(eqt[i]);eqd(i,1)}
+}
+eqstop();
+// ¿Está sonando el audio? En marcos incrustados (YouTube, Dailymotion, modo directo) no se puede saber si hay pausa o silencio: basta con que haya cargado
+function eqchk(){
+  if(!sa)return;
+  var ok=!L&&!er&&(f.style.display=="block"||(!v.paused&&!v.muted&&!v.ended&&v.readyState>=3));
+  if(ok)eqstart();else if(eqrun)eqstop();
+}
+// Revisa el estado cada 250 ms, solo mientras el modo solo audio está activo
+function eqm(){
+  if(sa){if(!eqp)eqp=setInterval(eqchk,250);eqchk()}
+  else{clearInterval(eqp);eqp=0;if(eqrun)eqstop()}
+}
+// Ese primer toque solo muestra el pie de página: se ignoran los clicks en los enlaces durante 350 ms
+n.addEventListener("click",function(e){if(Date.now()-rev<350){e.stopPropagation();e.preventDefault()}},true);
+
+// Carrusel: desplaza la lista de enlaces
+function sc(x){l.scrollLeft+=x*Math.round(l.clientWidth*.8)}
+
+// Flechas atenuadas en los extremos y desvanecido en el borde donde hay más canales
+function ed(){
+  var x=l.scrollLeft,m=l.scrollWidth-l.clientWidth,a=x<=2,z=x>=m-2,
+      ov=l.scrollWidth>d.getElementById("c").clientWidth+2?"":"none";   // flechas solo si los canales no caben
+  d.getElementById("al").style.display=d.getElementById("ar").style.display=ov;
+  d.getElementById("al").className=a?"i d":"i";
+  d.getElementById("ar").className=z?"i d":"i";
+  d.getElementById("fl").style.opacity=a?0:1;
+  d.getElementById("fr").style.opacity=z?0:1;
+}
+l.onscroll=ed;window.onresize=window.onload=ed;
+
+// Animación de carga (x=1 muestra, x=0 oculta) y cancela el temporizador de espera
+function w(x){clearTimeout(tm);L=x;d.getElementById("w").style.display=x?"block":"none";if(x)pi.style.display="none";eqchk()}
+
+// Reproduce; si el navegador bloquea el sonido sin gesto del usuario, reintenta en silencio
+function go(){
+  var p=v.play();
+  if(p&&p.catch)p.catch(function(e){
+    if(e.name=="NotAllowedError"){v.muted=true;am=1;var q=v.play();if(q&&q.catch)q.catch(function(){})}
+  });
+}
+
+// Click en el video: reproduce / activa el sonido / pausa
+function tg(){
+  if(v.paused){v.muted=false;s.textContent="";go()}
+  else if(v.muted){v.muted=false;s.textContent=""}
+  else v.pause();
+}
+// Si el navegador bloqueó el sonido, el primer click, toque o tecla del usuario lo activa
+function un(){if(am){am=0;v.muted=false;s.textContent=""}}
+d.addEventListener("click",un);d.addEventListener("touchstart",un);
+v.onpause=function(){if(!L)pi.style.display="block";eqchk()};
+v.onplaying=function(){er=0;rv();w(0);re=0;pi.style.display="none";s.textContent=v.muted?"🔇 Pulsa cualquier tecla o haz click para activar el sonido":""};
+v.onerror=function(){if(!h&&v.getAttribute("src")){if(st==1)return mdoc(cu);er=1;w(0);s.textContent="No se pudo cargar: "+(m||"formato no soportado")+". Posible bloqueo CORS, contenido mixto http/https o enlace caído."}};
+
+// Grupos: se crean solos a partir del atributo data-g de cada canal; se muestra un grupo a la vez
+var gr=d.getElementById("gr");
+function sg(k){
+  var i,x=l.getElementsByTagName("button"),y=gr.getElementsByTagName("button");
+  for(i=0;i<x.length;i++)x[i].style.display=x[i].getAttribute("data-g")==k?"":"none";
+  for(i=0;i<y.length;i++)y[i].className=y[i].getAttribute("data-g")==k?"g ga":"g";
+  l.scrollLeft=0;ed();
+}
+(function(){
+  var x=l.getElementsByTagName("button"),ks=[],ct={},i,k,b,n;
+  for(i=0;i<x.length;i++){k=x[i].getAttribute("data-g")||"Otros";x[i].setAttribute("data-g",k);if(!ct[k]){ct[k]=0;ks.push(k)}ct[k]++}
+  ks.forEach(function(k){
+    b=d.createElement("button");b.className="g";b.setAttribute("data-g",k);b.textContent=k;
+    if(MOSTRAR_CANTIDAD){n=d.createElement("span");n.className="n";n.textContent=" ("+ct[k]+")";b.appendChild(n)}
+    b.onclick=function(){sg(k)};gr.appendChild(b);
+  });
+})();
+
+// ¿Se bloquea el puntero sobre Dailymotion? (ver DM_BLOQUEAR_PUNTERO)
+function dmb(){
+  var sinTactil=!(navigator.maxTouchPoints>0);
+  if(DM_BLOQUEAR_PUNTERO=="siempre")return sinTactil;
+  if(DM_BLOQUEAR_PUNTERO=="nunca")return false;
+  return sinTactil&&/Android|Tizen|Web0S|SMART-?TV|BRAVIA|CrKey|HbbTV/i.test(navigator.userAgent);
+}
+
+// Aviso breve en canales de Dailymotion cuando el puntero puede usarse (PC): si el navegador bloqueó el sonido, el reproductor muestra su icono 🔇
+function dmh(b,u){
+  if(!/dailymotion\.com/.test(u)||dmb())return;
+  s.textContent=sa?"Dailymotion: si no se escucha, desactiva el modo solo audio (ojo) y pulsa el icono 🔇 del reproductor":"Si no se escucha, pulsa el icono 🔇 del reproductor de Dailymotion";
+  setTimeout(function(){if(b.className=="on"&&/^(Dailymotion: )?[Ss]i no se escucha/.test(s.textContent))s.textContent=""},10000);
+}
+
+// Muestra el video (se oculta al cambiar de canal para que no se vea el marcador blanco con el ícono de play que dibuja Hi Browser al cargar)
+function rv(){v.style.opacity=""}
+v.addEventListener("loadeddata",rv);
+
+// Cambia al canal siguiente (x=1) o anterior (x=-1) de toda la lista, con vuelta al principio/final
+function cc(x){
+  var all=[].slice.call(l.getElementsByTagName("button")),i=0,j,b;
+  for(j=0;j<all.length;j++)if(all[j].className=="on"){i=j;break}
+  b=all[(i+x+all.length)%all.length];
+  sg(b.getAttribute("data-g"));                // muestra el grupo del nuevo canal
+  play(b);
+  l.scrollLeft=Math.max(0,b.offsetLeft-(l.clientWidth-b.offsetWidth)/2);   // lo centra en el carrusel
+  ed();
+}
+
+// Números 0-9: se acumulan y saltan al canal de esa posición en la lista (todos los canales, en orden); 1,5 s sin pulsar confirma
+var dgs="",dgt,dge=d.getElementById("dg");
+function dgx(t,sub){                           // muestra el cuadro con el número (y el nombre del canal)
+  dge.textContent=t;
+  if(sub){var sm=d.createElement("small");sm.textContent=sub;dge.appendChild(sm)}
+  dge.style.display="block";
+}
+function dk(c){
+  var tot=l.getElementsByTagName("button").length;
+  if(!dgs&&c==0)return;
+  dgs+=c;dgx(dgs);clearTimeout(dgt);
+  if(dgs.length>=String(tot).length||parseInt(dgs,10)*10>tot)dgc();   // ya no puede ser un número más largo: confirma al instante
+  else dgt=setTimeout(dgc,1500);
+}
+function dgc(){
+  clearTimeout(dgt);
+  var q=parseInt(dgs,10),b=l.getElementsByTagName("button")[q-1];
+  dgs="";
+  if(b){sg(b.getAttribute("data-g"));play(b);l.scrollLeft=Math.max(0,b.offsetLeft-(l.clientWidth-b.offsetWidth)/2);ed();dgx(q,b.textContent)}
+  else dgx(q,"No existe");
+  dgt=setTimeout(function(){dge.style.display="none"},1500);
+}
+
+// ▲ ▼: pasa del grupo activo a los canales (▼) y de los canales al grupo activo (▲)
+function fr(abajo){
+  var a=d.activeElement,x=a,enCanales=false,t,q,j;
+  while(x&&x!==d.body){if(x.id=="c"){enCanales=true;break}x=x.parentNode}
+  if(abajo){
+    if(enCanales)return;
+    t=d.querySelector("#l .on");
+    if(!(t&&t.offsetParent)){q=l.getElementsByTagName("button");t=null;for(j=0;j<q.length;j++)if(q[j].offsetParent){t=q[j];break}}
+  }else{
+    if(!enCanales&&a&&a!==d.body)return;       // ya está en la fila de grupos
+    t=d.querySelector("#gr .ga")||d.querySelector("#gr button");
+  }
+  if(t)t.focus();
+}
+
+// ===== APP DE ANDROID TV: recuperación del foco del teclado =====
+// Los reproductores incrustados (sobre todo Dailymotion) pueden quedarse con el foco y entonces el control remoto deja de llegar a esta página.
+// Solo actúa dentro de la app (que añade "TeleMacaira" al agente de usuario). Se comunica con ella mediante mensajes de consola.
+var EN_APP=/TeleMacaira/.test(navigator.userAgent),lgf=0,fok=1;
+function tlog(m){if(EN_APP&&window.console)console.log("TeleApp:"+m)}
+function rcf(){                                 // devuelve el foco del teclado a esta página, al canal activo
+  var b=d.querySelector("#l .on"),q,j;
+  if(!(b&&b.offsetParent)){q=l.getElementsByTagName("button");b=null;for(j=0;j<q.length;j++)if(q[j].offsetParent){b=q[j];break}}
+  try{window.focus()}catch(x){}
+  if(b)b.focus();
+}
+if(EN_APP){
+  ["left:0;bottom:0","right:0;bottom:0","left:0;top:0","right:0;top:0"].forEach(function(pos,k){
+    var rz=d.createElement("div");             // 4 esquinas inertes (20×20 px, siempre encima del video): un toque en cualquiera recupera el foco
+    rz.id="rz"+k;rz.style.cssText="position:fixed;width:20px;height:20px;z-index:9999;"+pos;
+    rz.onclick=rz.ontouchstart=function(){show();rcf()};
+    d.body.appendChild(rz);
+  });
+  setInterval(function(){                       // vigilante: cada 0,5 s comprueba dónde está el foco
+    var a=d.activeElement,bien;
+    if(a===f&&f.style.display=="block")rcf();                                  // un reproductor incrustado se quedó con el foco
+    else if(!a||a===d.body||a===d.documentElement||!d.hasFocus())rcf();        // nada enfocado, o la página perdió el foco del teclado: lo reclama
+    bien=d.hasFocus()&&d.activeElement!==f;
+    if(!bien&&Date.now()-lgf>3000){lgf=Date.now();fok=0;tlog("sinfoco")}       // no se pudo recuperar desde aquí: se avisa a la app
+    else if(bien&&!fok){fok=1;tlog("enfoque")}
+  },500);
+}
+
+// Control remoto: ◄ ► mueven el foco, ▲ ▼ cambian entre la fila de grupos y la de canales, OK acciona el botón
+// En la app de Android TV, las teclas del control se traducen a estas: CH+/CH− → AvPág/RePág, rojo → F1, verde → F2, play/pausa → F3
+d.onkeydown=function(e){
+  tlog("tecla");
+  show();un();
+  var k=e.keyCode,K=e.key,V=[].filter.call(B,function(x){return x.offsetParent}),i=V.indexOf(d.activeElement);
+  // CH+ / CH− (en Hi Browser llegan como key="ChannelUp"/"ChannelDown", keyCode 33/34, que también son AvPág/RePág en un teclado)
+  var cd=(K=="ChannelUp"||k==33)?1:(K=="ChannelDown"||k==34)?-1:0;
+  if(cd){e.preventDefault();if(!e.repeat)cc(cd);return}
+  if(k==403||k==112||K=="ColorF0Red"){e.preventDefault();if(!e.repeat)ta();return}      // rojo → ojo (solo audio)
+  if(k==404||k==113||K=="ColorF1Green"){e.preventDefault();if(!e.repeat)tl();return}    // verde → candado del pie
+  if(k==114||k==179||k==415||K=="MediaPlayPause"||K=="MediaPlay"||K=="MediaPause"){e.preventDefault();if(!e.repeat)ac();return}   // play/pausa
+  var nm=(k>=48&&k<=57)?k-48:(k>=96&&k<=105)?k-96:-1;                                   // números
+  if(nm>=0&&!e.ctrlKey&&!e.altKey&&!e.metaKey&&!e.shiftKey){e.preventDefault();if(!e.repeat)dk(nm);return}
+  if(k==38||k==40){e.preventDefault();fr(k==40);return}
+  if(k!=37&&k!=39&&k!=13&&k!=23)return;
+  e.preventDefault();
+  if(i<0){var a=d.querySelector("#l .on");(a&&a.offsetParent?a:V[0]).focus()}
+  else if(k==37)V[Math.max(i-1,0)].focus();
+  else if(k==39)V[Math.min(i+1,V.length-1)].focus();
+  else V[i].click();
+};
+
+// Tipo de enlace: "h" HLS, "d" DASH, "v" archivo de video/audio, "f" página incrustada
+function kind(u){
+  var r;
+  if(r=u.match(/youtube\.com\/channel\/(UC[\w-]{22})/))
+    return["f","https://www.youtube.com/embed/live_stream?channel="+r[1]+"&autoplay=1&playsinline=1"];
+  if(r=u.match(/youtube\.com\/user\/([\w-]+)/))
+    return["f","https://www.youtube.com/embed?listType=user_uploads&list="+r[1]+"&autoplay=1&playsinline=1"];
+  if(r=u.match(/(?:youtube\.com\/(?:watch\?(?:.*&)?v=|live\/|shorts\/)|youtu\.be\/)([\w-]{11})/))
+    return["f","https://www.youtube.com/embed/"+r[1]+"?autoplay=1&playsinline=1&rel=0"];
+  if(r=u.match(/(?:dailymotion\.com\/video\/|dai\.ly\/|dailymotion\.com\/player\.html\?(?:.*&)?video=)([a-z0-9]+)/i))
+    return["f","https://www.dailymotion.com/embed/video/"+r[1]+"?autoplay=1"];
+  if(r=u.match(/vimeo\.com\/(?:video\/)?(\d+)/))
+    return["f","https://player.vimeo.com/video/"+r[1]+"?autoplay=1"];
+  if(/\.(mp4|webm|ogv|m4v|mov|mp3|aac|m4a|ogg|opus|wav|flac)(\?|#|$)/i.test(u))return["v",u];
+  if(/\.mpd(\?|#|$)/i.test(u))return["d",u];
+  if(/\.m3u8/i.test(u))return["h",u];
+  return["f",u];
+}
+
+// Respaldo 1: reproducción nativa del navegador (<video src>), que no depende de CORS
+function nat(u){
+  if(h){h.destroy();h=null}
+  st=1;cu=u;v.src=u;go();
+  s.textContent="Reintentando en modo nativo…";
+}
+
+// Respaldo 2: "modo directo": el navegador abre el .m3u8 en un marco con su propio reproductor
+// (es lo que hace el otro sitio con <iframe src="...m3u8">); tampoco depende de CORS
+function mdoc(u){
+  st=2;if(h){h.destroy();h=null}
+  v.pause();v.removeAttribute("src");v.style.display="none";
+  f.style.display="block";f.src=u;
+  f.onload=function(){w(0);s.textContent="Modo directo del navegador"+(le?" (hls.js: "+le+")":"")+". Si no se ve nada, el navegador no admite este stream.";setTimeout(function(){if(st==2)s.textContent=""},15000)};
+}
+
+var YT_KEY="AIzaSyBu8OYqSnrctZfemcp9qfFQ61TL6RPtltQ", ytc={};   // ytc: caché en memoria {ID_semilla:{id,t}}
+// Obtiene el ID del directo activo a partir de un ID de video conocido y llama cb(id, mensaje)
+function yt(seed,cb){
+  var c=ytc[seed],A="https://www.googleapis.com/youtube/v3/",K="&key="+YT_KEY;
+  if(c&&Date.now()-c.t<600000)return cb(c.id);
+  function ok(id){ytc[seed]={id:id,t:Date.now()};cb(id)}
+  function jx(url,g){
+    var x=new XMLHttpRequest();x.open("GET",url);
+    x.onload=function(){var r;try{r=JSON.parse(x.responseText)}catch(e){}
+      if(!r||r.error)return cb(0,"No se pudo consultar la API de YouTube"+(r&&r.error?" ("+r.error.message+")":""));
+      g(r)};
+    x.onerror=function(){cb(0,"No se pudo conectar con la API de YouTube")};
+    x.send();
+  }
+  function bs(ch){                             // busca el directo activo de un canal
+    jx(A+"search?part=id&type=video&eventType=live&maxResults=1&channelId="+ch+K,function(r){
+      var q=r.items&&r.items[0];
+      if(q)return ok(q.id.videoId);
+      ytc[seed]={id:0,t:Date.now()};           // sin directo en la API: se recuerda 10 min para no gastar más cuota (se reproduce el respaldo)
+      cb(0)
+    })
+  }
+  if(/^UC/.test(seed))return bs(seed);         // data-yt con ID de canal (UC…): busca directamente
+  jx(A+"videos?part=snippet&id="+seed+K,function(r){   // data-yt con ID de video: ¿sigue en directo?
+    var it=r.items&&r.items[0];
+    if(!it)return cb(0,"Video de YouTube no encontrado");
+    if(it.snippet.liveBroadcastContent=="live")return ok(seed);
+    bs(it.snippet.channelId)
+  })
+}
+
+function play(b,auto){
+  if(b.className=="on")return;                 // el enlace activo está deshabilitado
+  var u=b.getAttribute("data-u"),t=b.getAttribute("data-t"),i,all=l.getElementsByTagName("button"),k,y;
+  for(i=0;i<all.length;i++){all[i].className="";all[i].removeAttribute("aria-disabled")}
+  b.className="on";b.setAttribute("aria-disabled","true");ika();
+  var gt=gr.getElementsByTagName("button");for(i=0;i<gt.length;i++)gt[i].setAttribute("data-p",gt[i].getAttribute("data-g")==b.getAttribute("data-g")?"1":"");   // marca el grupo que se está reproduciendo
+  d.getElementById("rf").content=b.getAttribute("data-r")=="n"?"no-referrer":"strict-origin-when-cross-origin";   // data-r="n": sin Referer
+  er=0;v.style.opacity="0";w(1);s.textContent="";le="";re=0;ne=0;st=0;m="";
+  v.muted=false;am=0;                          // intenta con sonido; si el navegador lo bloquea, go() reintenta en silencio
+  if(h){h.destroy();h=null}                    // detiene el video anterior
+  if(dp){dp.reset();dp=null}
+  v.pause();
+  k=t?[t,u]:kind(u);y=k[0];u=k[1];cu=u;
+
+    if(y=="f"){                                  // YouTube, Dailymotion, Vimeo, otras páginas
+    var q=b.getAttribute("data-yt");
+    f.style.pointerEvents=(/dailymotion\.com/.test(u)&&dmb())?"none":"";   // Dailymotion sin táctil: evita el 2x por click sostenido
+    v.style.display="none";f.style.display="block";
+    if(q&&YT_KEY.indexOf("PEGA")<0){           // YouTube con consulta automática del directo activo
+      f.onload=null;f.src="about:blank";
+      yt(q,function(id,msg){
+        if(b.className!="on")return;           // el usuario ya eligió otro enlace
+        f.onload=function(){w(0);b.focus()};
+        f.src=id?"https://www.youtube.com/embed/"+id+"?autoplay=1&mute=0":u;
+        if(!id&&msg&&window.console)console.info("YouTube API:",msg);   // sin ID, se reproduce el respaldo (live_stream?channel=); el aviso va solo a la consola
+      });
+      return;
+    }
+    f.onload=function(){w(0);b.focus();dmh(b,u)};f.src=u;
+    return;
+  }
+  f.onload=null;f.style.pointerEvents="";f.style.display="none";f.src="about:blank";v.style.display="block";
+  tm=setTimeout(function(){if(st==1)return mdoc(u);er=1;w(0);s.textContent="Sin respuesta tras 20 s"+(le?" (último aviso: "+le+")":"")+". Prueba otro enlace o revisa que el stream esté activo."},20000);
+
+  if(y=="m"){mdoc(u);return}                   // forzar modo directo con data-t="m"
+  if(y=="h"&&window.Hls&&Hls.isSupported()){
+    h=new Hls({capLevelToPlayerSize:true,startLevel:0,lowLatencyMode:false});
+    h.on(Hls.Events.ERROR,function(e,x){
+      var c=x.response&&x.response.code;
+      le=x.details+(c?" HTTP "+c:"");
+      if(L&&x.type=="networkError"&&++ne>=2)return nat(u);   // aún sin reproducir: modo nativo (no depende de CORS)
+      if(!x.fatal)return;
+      m=le;
+      if(x.details=="manifestLoadError")return nat(u);
+      if(re<3){                                // recuperación automática (hasta 3 intentos)
+        if(x.type=="networkError"){er=1;re++;s.textContent="Reconectando…";return h.startLoad()}
+        if(x.type=="mediaError"){re++;return h.recoverMediaError()}
+      }
+      if(x.type=="networkError")return nat(u);
+      er=1;w(0);s.textContent="Error: "+x.type+" - "+m;
+    });
+    h.loadSource(u);h.attachMedia(v);
+  }else if(y=="d"){                            // DASH (.mpd): carga dash.js solo cuando hace falta
+    var z=function(){
+      if(b.className!="on")return;
+      dp=dashjs.MediaPlayer().create();
+      dp.on("error",function(e){er=1;w(0);s.textContent="Error DASH: "+((e.error&&e.error.message)||e.error)});
+      dp.initialize(v,u,true);
+    };
+    if(window.dashjs)z();
+    else{
+      var x=d.createElement("script");x.src="https://cdn.jsdelivr.net/npm/dashjs@4/dist/dash.all.min.js";
+      x.onload=z;x.onerror=function(){er=1;w(0);s.textContent="No se pudo cargar dash.js"};
+      d.head.appendChild(x);
+    }
+    return;
+  }else if(y=="v"||v.canPlayType("application/vnd.apple.mpegurl")){
+    if(y=="h")st=1;                            // HLS nativo: si falla, pasa al modo directo
+    v.src=u;go();return;                       // archivo directo o HLS nativo
+  }else{
+    er=1;w(0);s.textContent=window.Hls?"Este navegador no soporta MediaSource (HLS)":"No se pudo cargar hls.js";
+    return;
+  }
+  go();
+}
+
+d.onmousemove=d.ontouchstart=d.onclick=show;
+ikp();ika();show();
+var b0=l.getElementsByTagName("button")[0],q0=l.getElementsByTagName("button");
+for(var j0=0;j0<q0.length;j0++)if(q0[j0].textContent==CANAL_INICIAL){b0=q0[j0];break}
+sg(b0.getAttribute("data-g"));
+play(b0);      // canal inicial al cargar
+tlog("listo");
+</script>
+</body>
+</html>
