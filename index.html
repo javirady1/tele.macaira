@@ -501,37 +501,6 @@ function mdoc(u){
   f.onload=function(){w(0);s.textContent="Modo directo del navegador"+(le?" (hls.js: "+le+")":"")+". Si no se ve nada, el navegador no admite este stream.";setTimeout(function(){if(st==2)s.textContent=""},15000)};
 }
 
-var YT_KEY="AIzaSyBu8OYqSnrctZfemcp9qfFQ61TL6RPtltQ", ytc={};   // ytc: caché en memoria {ID_semilla:{id,t}}
-// Obtiene el ID del directo activo a partir de un ID de video conocido y llama cb(id, mensaje)
-function yt(seed,cb){
-  var c=ytc[seed],A="https://www.googleapis.com/youtube/v3/",K="&key="+YT_KEY;
-  if(c&&Date.now()-c.t<600000)return cb(c.id);
-  function ok(id){ytc[seed]={id:id,t:Date.now()};cb(id)}
-  function jx(url,g){
-    var x=new XMLHttpRequest();x.open("GET",url);
-    x.onload=function(){var r;try{r=JSON.parse(x.responseText)}catch(e){}
-      if(!r||r.error)return cb(0,"No se pudo consultar la API de YouTube"+(r&&r.error?" ("+r.error.message+")":""));
-      g(r)};
-    x.onerror=function(){cb(0,"No se pudo conectar con la API de YouTube")};
-    x.send();
-  }
-  function bs(ch){                             // busca el directo activo de un canal
-    jx(A+"search?part=id&type=video&eventType=live&maxResults=1&channelId="+ch+K,function(r){
-      var q=r.items&&r.items[0];
-      if(q)return ok(q.id.videoId);
-      ytc[seed]={id:0,t:Date.now()};           // sin directo en la API: se recuerda 10 min para no gastar más cuota (se reproduce el respaldo)
-      cb(0)
-    })
-  }
-  if(/^UC/.test(seed))return bs(seed);         // data-yt con ID de canal (UC…): busca directamente
-  jx(A+"videos?part=snippet&id="+seed+K,function(r){   // data-yt con ID de video: ¿sigue en directo?
-    var it=r.items&&r.items[0];
-    if(!it)return cb(0,"Video de YouTube no encontrado");
-    if(it.snippet.liveBroadcastContent=="live")return ok(seed);
-    bs(it.snippet.channelId)
-  })
-}
-
 function play(b,auto){
   if(b.className=="on")return;                 // el enlace activo está deshabilitado
   var u=b.getAttribute("data-u"),t=b.getAttribute("data-t"),i,all=l.getElementsByTagName("button"),k,y;
@@ -547,19 +516,8 @@ function play(b,auto){
   k=t?[t,u]:kind(u);y=k[0];u=k[1];cu=u;
 
     if(y=="f"){                                  // YouTube, Dailymotion, Vimeo, otras páginas
-    var q=b.getAttribute("data-yt");
     f.style.pointerEvents=(/dailymotion\.com/.test(u)&&dmb())?"none":"";   // Dailymotion sin táctil: evita el 2x por click sostenido
     v.style.display="none";f.style.display="block";
-    if(q&&YT_KEY.indexOf("PEGA")<0){           // YouTube con consulta automática del directo activo
-      f.onload=null;f.src="about:blank";
-      yt(q,function(id,msg){
-        if(b.className!="on")return;           // el usuario ya eligió otro enlace
-        f.onload=function(){w(0);b.focus()};
-        f.src=id?"https://www.youtube.com/embed/"+id+"?autoplay=1&mute=0":u;
-        if(!id&&msg&&window.console)console.info("YouTube API:",msg);   // sin ID, se reproduce el respaldo (live_stream?channel=); el aviso va solo a la consola
-      });
-      return;
-    }
     f.onload=function(){w(0);b.focus();dmh(b,u)};f.src=u;
     return;
   }
